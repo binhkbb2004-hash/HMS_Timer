@@ -96,7 +96,7 @@ module chk_timer_counter (
     // Khi đang chỉnh Giờ, Phút và Giây phải đứng im
     ap_ms_frozen_in_set_h: assert property (
         (pause_cnt && set_h) |=> $stable(m_out) && $stable(s_out)
-    ) else $error("SVA FAIL: Phut/Giay tu dong bi lech khi dang chinh Gio!");
+    ) else $error("SVA FAIL: Phut/Giay bi lech khi dang chinh Gio");
 
     // Khi đang chỉnh Phút, Giờ và Giây phải đứng im
     ap_hs_frozen_in_set_m: assert property (

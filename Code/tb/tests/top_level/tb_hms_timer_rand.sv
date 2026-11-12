@@ -46,7 +46,7 @@ module tb_hms_timer_rand();
         idle_time_ms dist {
             [1:15]      :/ 10, // 10% nghỉ 1 - 15 ms
             [100:500]   :/ 70, // 70% nghỉ 100 - 500 ms
-            [5010:6000] :/ 20  // 20% Bỏ đi uống nước (nghỉ hơn 5s)
+            [5010:6000] :/ 20  // 20% nghỉ hơn 5s
         };
     }
 
